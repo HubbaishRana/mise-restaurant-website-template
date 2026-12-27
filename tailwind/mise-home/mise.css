@@ -1,0 +1,19 @@
+/*! Mise · Tailwind CSS theme · Motionmart · © 2026 Motionmart. MIT License. */
+/* Tailwind CSS v4. Import this file once, after Tailwind, in your global CSS:
+ *   @import "tailwindcss";
+ *   @import "./mise.css";
+ * The pack colours become Tailwind colours (bg-mise-accent, text-mise-ink, border-mise-accent/40 ...),
+ * and changing them here recolours every Mise component as well.
+ * Tailwind CSS v3: keep only the :root block with the hex values, and add
+ *   colors: { 'mise-accent': 'var(--mise-accent)', 'mise-ink': 'var(--mise-ink)' } to theme.extend in tailwind.config. */
+@theme {
+  --color-mise-accent: #9e2b3a;
+  --color-mise-ink: #ffffff;
+}
+
+@layer base {
+  :root {
+    --mise-accent: var(--color-mise-accent);
+    --mise-ink: var(--color-mise-ink);
+  }
+}
